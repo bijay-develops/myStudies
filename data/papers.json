@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+    "authors": ["Satoshi Nakamoto"],
+    "venue": "Self-published",
+    "year": 2008,
+    "section": "Blockchain",
+    "tags": ["Cryptography", "Consensus", "P2P"],
+    "pdf": "https://bitcoin.org/bitcoin.pdf",
+    "link": "https://bitcoin.org/bitcoin.pdf",
+    "reflection": "Key takeaways: longest-chain rule as probabilistic finality, incentives as security, block propagation latency matters."
+  },
+  {
+    "title": "Attention Is All You Need",
+    "authors": ["Vaswani et al."],
+    "venue": "NeurIPS",
+    "year": 2017,
+    "section": "Machine Learning",
+    "tags": ["Transformers", "Sequence Modeling"],
+    "link": "https://arxiv.org/abs/1706.03762",
+    "code": "https://github.com/tensorflow/tensor2tensor",
+    "reflection": "Scaled dot-product attention + positional encoding displaced RNNs. Watch memory: O(n^2) attention."
+  }
+]
